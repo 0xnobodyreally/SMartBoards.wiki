@@ -1,0 +1,1 @@
+When a new version of **SMartBoards** is available it can be installed via `OTA updates` (via internet) and `local updates` (from a `.bin` file on your computer).
