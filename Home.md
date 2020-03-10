@@ -24,6 +24,6 @@ You can use **SMartBoards** to control a `WS8211/WS8212b LED Strip`, a `RGB LED 
 
 > Is **SMartBoards** free?
 
-**SMartBoards** is free to try, it is limited to 30 minutes of usage before it resets to defaults and it needs to be set up again. Use this trial period to test all the features and see if **SMartBoards** suits your needs. 
+**SMartBoards** is free to try, it is limited to 180 minutes of usage before it resets to defaults and it needs to be set up again. Use this trial period to test all the features and see if **SMartBoards** suits your needs. 
 
 Check the [this page](./Activation-&-License-Key) for more information about limitations and purchasing a License Key.
