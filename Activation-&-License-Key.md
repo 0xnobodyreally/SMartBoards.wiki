@@ -23,7 +23,7 @@ When you activate a SMartBoard the License Key will be linked to the MAC address
 ***
 
 ## SMartBoards price and offers:
-A discounted price is available for purchasing multiple licenses: <a href="mailto:smartboards@marcolino.net?subject=Message about SMartBoards License">Email me to enquire about multiple licenses</a>  
+A discounted price is available for purchasing multiple licenses: <a href="mailto:smartboards@icanfixitweb.net?subject=SMartBoards multiple licenses enquiry" target="_blank">Email me to enquire about multiple licenses</a>  
 
 ### Promotional price (valid until 30th June 2020)
 * 1 or more:  `£3.99 each`
