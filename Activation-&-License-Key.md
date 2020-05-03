@@ -6,18 +6,18 @@ When you are satisfied with your SMartBoard you can purchase a license to use it
 
 ***
 
+You can [purchase a single license for SMartBoards from here](http://icanfixit.fetchapp.com/sell/3d96196d) or from the link below:
 
-You can purchase a single license for SMartBoards from the link below:
+[![Buy now](http://www.paypal.com/en_US/i/btn/btn_buynow_LG.gif)](http://icanfixit.fetchapp.com/sell/3d96196d)
 
-<a href="http://icanfixit.fetchapp.com/sell/3d96196d"><img src="http://www.paypal.com/en_US/i/btn/btn_buynow_LG.gif" alt="" /></a>
-
-When you activate a SMartBoard the License Key will be linked to the MAC address of device you've activated it from.
+When you activate a SMartBoard the License Key will be linked to the MAC address of device you've activated it from. Please see the [FAQ page](https://github.com/icanfixitweb/SMartBoards/wiki/Frequently-Asked-Questions#can-i-use-my-license-key-on-a-new-device) about moving an existing license to a new device.
 
 
 ***
 
 ## SMartBoards price and offers:
-A discounted price is available for purchasing multiple licenses: <a href="mailto:smartboards@icanfixitweb.net?subject=SMartBoards multiple licenses enquiry" target="_blank">Email me to enquire about multiple licenses</a>  
+A discounted price is available for purchasing multiple licenses. However, at the moment this is not an automated process.
+<a href="mailto:smartboards@icanfixitweb.net?subject=SMartBoards multiple licenses enquiry" target="_blank">Email me to enquire about multiple licenses</a>  
 
 ### Promotional price (valid until 30th June 2020)
 * 1 or more:  `£3.99 each`
