@@ -7,17 +7,11 @@ When you are satisfied with your SMartBoard you can purchase a license to use it
 ***
 
 
-<p align="center">
 You can purchase a single license for SMartBoards from the link below:
-</p>
 
-<p align="center">
 <a href="http://icanfixit.fetchapp.com/sell/3d96196d"><img src="http://www.paypal.com/en_US/i/btn/btn_buynow_LG.gif" alt="" /></a>
-</p>
 
-<p align="center">
 When you activate a SMartBoard the License Key will be linked to the MAC address of device you've activated it from.
-</p>
 
 
 ***
