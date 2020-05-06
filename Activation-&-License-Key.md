@@ -19,19 +19,15 @@ When you activate a SMartBoard the License Key will be linked to the MAC address
 A discounted price is available for purchasing multiple licenses. However, at the moment this is not an automated process.
 <a href="mailto:smartboards@icanfixitweb.net?subject=SMartBoards multiple licenses enquiry" target="_blank">Email me to enquire about multiple licenses</a>  
 
-### Promotional price (valid until 30th June 2020)
-* 1 or more:  `£3.99 each`
-* 3 or more:  `£3.59 each (10% off)`
-* 5 or more:  `£3.39 each (15% off)`
-* 10 or more: `£3.19 each (20% off)`
-* 20 or more: `£3 each (25% off)`
+### Promotional launch price (valid until 30th June 2020)
+* 1 or more:  `£1.99 each`
 
 ***
 
 ### Full price:
-* 1 or more:  `£4.99 each`
-* 3 or more:  `£4.49 each (10% off)`
-* 5 or more:  `£4.24 each (15% off)`
-* 10 or more: `£3.99 each (20% off)`
-* 20 or more: `£3.74 each (25% off)`
+* 1 or more:  `£3.99 each`
+* 3 or more:  `£3.59 each (10% off)`
+* 5 or more:  `£3.39 each (15% off)`
+* 10 or more: `£3.19 each (20% off)`
+* 20 or more: `£2.99 each (25% off)`
 
